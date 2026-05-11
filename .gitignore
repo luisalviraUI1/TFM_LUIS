@@ -1,0 +1,54 @@
+# Word and office temporary files
+~$*
+**/~$*
+*.tmp
+*.temp
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and test outputs
+tmp/
+temp/
+_tmp/
+_temp/
+cache/
+.cache/
+dist/
+build/
+out/
+coverage/
+
+# Dependency folders
+node_modules/
+
+# Original binary/source documents require explicit review before versioning
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.zip
+*.7z
+*.rar
